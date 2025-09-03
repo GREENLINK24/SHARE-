@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>공유 농기계 | SHARE농</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="search-container">
+                <input type="text" placeholder="작물, 지역, 작업 종류를 입력하여 AI 추천 받기" id="search">
+                <button id="search-btn">🔍</button>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">홈</a></li>
+                    <li class="dropdown">
+                        <a href="matching.html">AI 매칭 서비스</a> 
+                        <ul class="dropdown-content">
+                            <li><a href="matching.html">맞춤 농기계</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="share.html">나눠농</a>
+                        <ul class="dropdown-content">
+                            <li><a href="reservation.html">농기계 예약·공유</a></li>
+                            <li><a href="calendar.html">농농캘린더</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="농뮤니티.html">농뮤니티</a> 
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="shared-machines">
+        <h2>🚜 공유 농기계 목록</h2>
+        <p>현재 공유 가능한 농기계 목록을 확인하고 예약하세요.</p>
+        <div class="machine-list-container">
+            <div class="machine-card">
+                <img src="https://via.placeholder.com/300x200" alt="트랙터 이미지" class="machine-image">
+                <h3>대형 트랙터 (120마력)</h3>
+                <p class="description">강력한 힘으로 넓은 밭도 효율적으로 작업합니다.</p>
+                <p class="price">일일 대여료: <b>150,000원</b></p>
+                <a href="reserve-form.html" class="reserve-btn">예약하기</a>
+            </div>
+            <div class="machine-card">
+                <img src="https://via.placeholder.com/300x200" alt="경운기 이미지" class="machine-image">
+                <h3>자동 경운기</h3>
+                <p class="description">정밀한 경운 작업이 가능한 스마트 경운기입니다.</p>
+                <p class="price">일일 대여료: <b>80,000원</b></p>
+                <a href="reserve-form.html" class="reserve-btn">예약하기</a>
+            </div>
+            <div class="machine-card">
+                <img src="https://via.placeholder.com/300x200" alt="콤바인 이미지" class="machine-image">
+                <h3>곡물 수확용 콤바인</h3>
+                <p class="description">빠르고 정확한 곡물 수확을 돕는 첨단 콤바인입니다.</p>
+                <p class="price">일일 대여료: <b>200,000원</b></p>
+                <a href="reserve-form.html" class="reserve-btn">예약하기</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 SHARE농</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>농농캘린더 | SHARE농</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/main.min.css" />
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="search-container">
+                <input type="text" placeholder="작물, 지역, 작업 종류를 입력하여 AI 추천 받기" id="search">
+                <button id="search-btn">🔍</button>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">홈</a></li>
+                    <li class="dropdown">
+                        <a href="matching.html">AI 매칭 서비스</a> 
+                        <ul class="dropdown-content">
+                            <li><a href="matching.html">맞춤 농기계</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="share.html">나눠농</a>
+                        <ul class="dropdown-content">
+                            <li><a href="reservation.html">농기계 예약·공유</a></li>
+                            <li><a href="calendar.html">농농캘린더</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="농뮤니티.html">농뮤니티</a> 
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="calendar-main-content">
+        <section id="calendar-section">
+            <h2>📅 농농캘린더</h2>
+            <p>작업 일정과 예약 현황을 한눈에 확인하세요!</p>
+            <div id="calendar"></div>
+        </section>
+
+        <aside class="sidebar">
+            <div class="sidebar-item">
+                <h3>✔ 오늘 할 일</h3>
+                <ul id="to-do-list">
+                    <li><input type="checkbox"> 감자 밭에 물주기</li>
+                    <li><input type="checkbox"> 트랙터 점검하기</li>
+                    <li><input type="checkbox"> 농자재 구매 목록 정리</li>
+                </ul>
+            </div>
+            <div class="sidebar-item">
+                <h3>🗓 다가오는 예약</h3>
+                <ul id="upcoming-reservations">
+                    <li>**09/25:** 트랙터 예약 (09:00 - 15:00)</li>
+                    <li>**09/28:** 이앙기 공유 (13:00 시작)</li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/main.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const calendarEl = document.getElementById('calendar');
+            const calendar = new FullCalendar.Calendar(calendarEl, {
+                initialView: 'dayGridMonth',
+                locale: 'ko',
+                headerToolbar: {
+                    left: 'prev,next today',
+                    center: 'title',
+                    right: 'dayGridMonth,timeGridWeek,timeGridDay'
+                },
+                events: [
+                    { title: '트랙터 예약', start: '2025-09-25', color: '#5ECE54' },
+                    { title: '감자 수확', start: '2025-09-27' },
+                    { title: '이앙기 공유', start: '2025-09-28', color: '#388e3c' }
+                ]
+            });
+            calendar.render();
+        });
+    </script>
+    <footer>
+        <p>&copy; 2025 SHARE농. All rights reserved.</p>
+    </footer>
+</body>
+</html>

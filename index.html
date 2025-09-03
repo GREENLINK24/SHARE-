@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHARE농 - 농업인을 위한 AI 솔루션</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="search-container">
+                <input type="text" placeholder="작물, 지역, 작업 종류를 입력하여 AI 추천 받기" id="search">
+                <button id="search-btn">🔍</button>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">홈</a></li>
+                    <li class="dropdown">
+                        <a href="matching.html">AI 매칭 서비스</a> 
+                        <ul class="dropdown-content">
+                            <li><a href="matching.html">맞춤 농기계</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="share.html">나눠농</a>
+                        <ul class="dropdown-content">
+                            <li><a href="reservation.html">농기계 예약·공유</a></li>
+                            <li><a href="calendar.html">농농캘린더</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="농뮤니티.html">농뮤니티</a>
+                        <ul class="dropdown-content">
+                            <li><a href="what-do.html">뭐하농</a></li>
+                            <li><a href="fun-farm.html">재밌농</a></li>
+                            <li><a href="share-info.html">공유농</a></li>
+                            <li><a href="what-it.html">뭐it농</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="ai-matching-intro">
+            <h2>AI 맞춤 농기계 추천</h2>
+            <p>몇 가지 질문에 답해주시면, SHARE농의 AI가 당신의 농장과 작업에 최적화된 농기계를 찾아드립니다</p>
+            <div id="question-container">
+                <button onclick="window.location.href='matching.html'">맞춤 농기계 추천받기</button>
+            </div>
+        </section>
+        
+        <section id="share-intro">
+            <h2>나눠농<h2>
+            <p>예약부터 일정까지 간편하게 제공해드립니다</p>
+            <div id="question-container">
+                <button onclick="window.location.href='share.html'">나눠농 시작하기</button>
+            </div>
+        </section>
+
+        <section id="community-main">
+            <h2>농뮤니티</h2>
+            <p>농업에 관심 있는 사람들 이리 이리 모여라</p>
+            <div class="community-options">
+                <a href="what-do.html" class="community-btn">
+                    <h3>뭐하농</h3>
+                    <p>일상을 지내면서 궁금한 점,<br> 무엇이든 물어보세요</p>
+                </a>
+                <a href="fun-farm.html" class="community-btn">
+                    <h3>재밌농</h3>
+                    <p>유쾌한 일상과 작물 자랑을<br>편안하게 공유하세요</p>
+                </a>
+                <a href="share-info.html" class="community-btn">
+                    <h3>공유농</h3>
+                    <p>귀농/귀촌, 지원금 등<br>다양한 농업 정보를 공유합니다</p>
+                </a>
+                <a href="what-it.html" class="community-btn">
+                    <h3>뭐it농</h3>
+                    <p>스마트팜과 농업 기술(IT) 관련 정보<br>Q&A로 궁금증을 해결하세요</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 SHARE농. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

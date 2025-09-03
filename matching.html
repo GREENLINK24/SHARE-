@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 기반 맞춤 농기계 서비스 | SHARE농</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="search-container">
+                <input type="text" placeholder="작물, 지역, 작업 종류를 입력하여 AI 추천 받기" id="search">
+                <button id="search-btn">🔍</button>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">홈</a></li>
+                    <li class="dropdown">
+                        <a href="matching.html">AI 매칭 서비스</a> 
+                        <ul class="dropdown-content">
+                            <li><a href="matching.html">맞춤 농기계</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="share.html">나눠농</a>
+                        <ul class="dropdown-content">
+                            <li><a href="reservation.html">농기계 예약·공유</a></li>
+                            <li><a href="calendar.html">농농캘린더</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="농뮤니티.html">농뮤니티</a> 
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="ai-matching-intro">
+        <h2>AI 맞춤 농기계 추천</h2>
+        <p>몇 가지 질문에 답해주시면, SHARE농의 AI가 당신의 농장과 작업에 최적화된 농기계를 찾아드립니다.</p>
+        <button id="farm-equipment" onclick="showQuestion()">맞춤 농기계 추천받기</button>
+    </section>
+
+    <div id="question-container" style="display: none;">
+        <div id="question1" class="question question-container" data-question="experience" style="display: none;">
+            <p>1. 농업 경력은 어느 정도 되시나요?</p>
+            <button onclick="nextQuestion('beginner')">0~3년</button>
+            <button onclick="nextQuestion('intermediate')">4~10년</button>
+            <button onclick="nextQuestion('advanced')">11년 이상</button>
+        </div>
+
+        <div id="question2" class="question question-container" data-question="environment" style="display: none;">
+            <p>2. 재배 환경을 선택해주세요.</p>
+            <button onclick="nextQuestion('indoor')">온실 재배</button>
+            <button onclick="nextQuestion('outdoor')">야외 재배</button>
+        </div>
+
+        <div id="question3" class="question question-container" data-question="equipment-type" style="display: none;">
+            <p>3. 농기계 종류를 선택해주세요.</p>
+            <button onclick="nextQuestion('smart')">지능형 농기계</button>
+            <button onclick="nextQuestion('standard')">일반 농기계</button>
+        </div>
+
+        <div id="question4" class="question question-container" data-question="method" style="display: none;">
+            <p>4. 주된 재배 방법을 선택해주세요.</p>
+            <button onclick="nextQuestion('direct_seeding')">직접 파종법</button>
+            <button onclick="nextQuestion('transplant')">정식 재배법</button>
+            <button onclick="nextQuestion('tillage')">밭갈이 및 경운법</button>
+            <button onclick="nextQuestion('cycle')">순환 재배</button>
+            <button onclick="nextQuestion('mulching')">멀칭</button>
+            <button onclick="nextQuestion('all')">전체</button>
+        </div>
+
+        <div id="question5" class="question question-container" data-question="region" style="display: none;">
+            <p>5. 지역을 선택해주세요.</p>
+            <button onclick="nextQuestion('gyeonggi')">경기도</button>
+            <button onclick="nextQuestion('chungcheong_south')">충청남도</button>
+            <button onclick="nextQuestion('chungcheong_north')">충청북도</button>
+            <button onclick="nextQuestion('jeolla_north')">전라북도</button>
+            <button onclick="nextQuestion('jeolla_south')">전라남도</button>
+            <button onclick="nextQuestion('gyeongsang_north')">경상북도</button>
+            <button onclick="nextQuestion('gyeongsang_south')">경상남도</button>
+            <button onclick="nextQuestion('gangwon')">강원도</button>
+            <button onclick="nextQuestion('jeju')">제주도</button>
+            <button onclick="nextQuestion('ullung_dokdo')">울릉도 및 독도</button>
+        </div>
+
+        <div id="question6" class="question question-container" data-question="crop-type" style="display: none;">
+            <p>6. 작물 유형을 선택해주세요.</p>
+            <button onclick="nextQuestion('cereal')">곡물작물</button>
+            <button onclick="nextQuestion('vegetable')">채소작물</button>
+            <button onclick="nextQuestion('fruit')">과일작물</button>
+        </div>
+    </div>
+
+    <div id="recommended-machines" class="result-container" style="display: none;">
+        <h3>AI가 추천하는 농기계:</h3>
+        <p>아래 목록은 SHARE농 AI의 종합 분석 결과를 바탕으로 추천되었습니다. 각 항목을 클릭하여 더 자세한 정보를 확인하세요.</p>
+        <ul id="machine-list"></ul>
+    </div>
+
+    <script src="script.js"></script>
